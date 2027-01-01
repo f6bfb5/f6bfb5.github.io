@@ -3,10 +3,9 @@ import { html } from 'satori-html';
 import { Resvg } from '@resvg/resvg-js';
 import { getAllBlogsStatic } from "../../scripts/blog";
 
-// import FusionPixel from '/fusion-pixel-12px-proportional-zh_hant.otf';
 import fs from 'fs';
 import path from 'path';
-const FusionPixel = fs.readFileSync(path.resolve('./src/styles/fonts/fusion-pixel-12px-proportional-zh_hant.otf'));
+const FusionPixel = fs.readFileSync(path.resolve('./src/styles/fonts/fusion-pixel-12px-proportional-zh_hant.otf.woff2'));
 
 export async function getStaticPaths() {
     const content = await getAllBlogsStatic();
