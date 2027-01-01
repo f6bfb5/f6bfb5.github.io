@@ -5,7 +5,7 @@ import { getAllBlogsStatic } from "../../scripts/blog";
 
 import fs from 'fs';
 import path from 'path';
-const FusionPixel = fs.readFileSync(path.resolve('./src/styles/fonts/fusion-pixel-12px-proportional-zh_hant.otf.woff2'));
+const FusionPixel = fs.readFileSync(path.resolve('./src/styles/fonts/fusion-pixel-12px-proportional-zh_hant.otf'));
 
 export async function getStaticPaths() {
     const content = await getAllBlogsStatic();
