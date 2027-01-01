@@ -1,9 +1,7 @@
-<!DOCTYPE html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="generator" content="Astro v3.3.0"><link rel="icon" href="/favicon.ico"><title>使用Google Sheet作為資料庫</title><!-- OGP --><meta property="og:url" content="https://f6bfb5.github.io/use-google-spreadsheet-as-database.html"><meta property="og:type" content="article"><meta property="og:title" content="使用Google Sheet作為資料庫"><meta property="og:description" content=""><meta property="og:image" content="https://f6bfb5.github.io/images/use-google-spreadsheet-as-database.png"><link rel="stylesheet" href="/_astro/_slug_.1fdd95d4.css" />
-<link rel="stylesheet" href="/_astro/_slug_.f06ea018.css" />
+<!DOCTYPE html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="generator" content="Astro v5.12.8"><link rel="icon" href="/favicon.ico"><title>使用Google Sheet作為資料庫</title><!-- OGP --><meta property="og:url" content="https://f6bfb5.github.io/use-google-spreadsheet-as-database.html"><meta property="og:type" content="article"><meta property="og:title" content="使用Google Sheet作為資料庫"><meta property="og:description" content><meta property="og:image" content="https://f6bfb5.github.io/images/use-google-spreadsheet-as-database.png"><link rel="stylesheet" href="/_astro/_slug_.DtIlV4Se.css">
+<link rel="stylesheet" href="/_astro/_slug_.Bl8XOFAI.css">
 <style>h1[data-astro-cid-gkspkard]{margin:0;font-size:1em;color:var(--title-color);display:inline-block}.title[data-astro-cid-gkspkard] span[data-astro-cid-gkspkard]:nth-child(9n-8){animation:Title_red .5s linear both}.title[data-astro-cid-gkspkard] span[data-astro-cid-gkspkard]:nth-child(9n-7){animation:Title_orange .5s linear both}.title[data-astro-cid-gkspkard] span[data-astro-cid-gkspkard]:nth-child(9n-6){animation:Title_yellow .5s linear both}.title[data-astro-cid-gkspkard] span[data-astro-cid-gkspkard]:nth-child(9n-5){animation:Title_lime .5s linear both}.title[data-astro-cid-gkspkard] span[data-astro-cid-gkspkard]:nth-child(9n-4){animation:Title_green .5s linear both}.title[data-astro-cid-gkspkard] span[data-astro-cid-gkspkard]:nth-child(9n-3){animation:Title_cyan .5s linear both}.title[data-astro-cid-gkspkard] span[data-astro-cid-gkspkard]:nth-child(9n-2){animation:Title_blue .5s linear both}.title[data-astro-cid-gkspkard] span[data-astro-cid-gkspkard]:nth-child(9n-1){animation:Title_purple .5s linear both}.title[data-astro-cid-gkspkard] span[data-astro-cid-gkspkard]:nth-child(9n){animation:Title_pink .5s linear both}@keyframes Title_red{0%{color:var(--bg-color);fill:transparent}50%{color:#e50020;fill:#e50020}to{color:var(--title-color);fill:var(--title-color)}}@keyframes Title_orange{0%{color:var(--bg-color);fill:transparent}50%{color:#ec6c00;fill:#ec6c00}to{color:var(--title-color);fill:var(--title-color)}}@keyframes Title_yellow{0%{color:var(--bg-color);fill:transparent}50%{color:#fbc600;fill:#fbc600}to{color:var(--title-color);fill:var(--title-color)}}@keyframes Title_lime{0%{color:var(--bg-color);fill:transparent}50%{color:#6fba2c;fill:#6fba2c}to{color:var(--title-color);fill:var(--title-color)}}@keyframes Title_green{0%{color:var(--bg-color);fill:transparent}50%{color:#008b38;fill:#008b38}to{color:var(--title-color);fill:var(--title-color)}}@keyframes Title_cyan{0%{color:var(--bg-color);fill:transparent}50%{color:#009fe8;fill:#009fe8}to{color:var(--title-color);fill:var(--title-color)}}@keyframes Title_blue{0%{color:var(--bg-color);fill:transparent}50%{color:#004da0;fill:#004da0}to{color:var(--title-color);fill:var(--title-color)}}@keyframes Title_purple{0%{color:var(--bg-color);fill:transparent}50%{color:#910782;fill:#910782}to{color:var(--title-color);fill:var(--title-color)}}@keyframes Title_pink{0%{color:var(--bg-color);fill:transparent}50%{color:#e40065;fill:#e40065}to{color:var(--title-color);fill:var(--title-color)}}.date[data-astro-cid-5grsw2hi]{margin-right:1em;color:var(--title-color)}article[data-astro-cid-5grsw2hi]{padding:10px;border:1px solid var(--subtitle-color);box-shadow:2px 2px 0 var(--subtext-color),4px 4px 0 var(--title-color);background-color:#e5edc8}
-</style><script type="module">
-</script>
-<script type="module" src="/_astro/page.75c7f027.js"></script></head><html lang="zh-Hant-TW" data-astro-cid-37fxchfa><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="generator" content="Astro v3.3.0"><link rel="icon" href="/favicon.ico"></head><body data-astro-cid-37fxchfa><header data-astro-cid-pux6a34n><nav data-astro-cid-pux6a34n><a href="/" data-astro-cid-pux6a34n> トリコじかけの明け暮れ</a><a href="/rss.xml" target="_blank" data-astro-cid-pux6a34n> rss</a><a style="display: none;" href="/sitemap.xml" target="_blank" data-astro-cid-pux6a34n> sitemap</a></nav></header><main class="container" data-astro-cid-37fxchfa><article data-astro-cid-5grsw2hi><span class="date" data-astro-cid-5grsw2hi>2022.07.23 Saturday</span><h1 class="title" data-astro-cid-gkspkard><span style="animation-delay:125ms;width:" data-astro-cid-gkspkard>使</span><span style="animation-delay:150ms;width:" data-astro-cid-gkspkard>用</span><span style="animation-delay:175ms;width:" data-astro-cid-gkspkard>G</span><span style="animation-delay:200ms;width:" data-astro-cid-gkspkard>o</span><span style="animation-delay:225ms;width:" data-astro-cid-gkspkard>o</span><span style="animation-delay:250ms;width:" data-astro-cid-gkspkard>g</span><span style="animation-delay:275ms;width:" data-astro-cid-gkspkard>l</span><span style="animation-delay:300ms;width:" data-astro-cid-gkspkard>e</span><span style="animation-delay:325ms;width:.25em;" data-astro-cid-gkspkard> </span><span style="animation-delay:350ms;width:" data-astro-cid-gkspkard>S</span><span style="animation-delay:375ms;width:" data-astro-cid-gkspkard>h</span><span style="animation-delay:400ms;width:" data-astro-cid-gkspkard>e</span><span style="animation-delay:425ms;width:" data-astro-cid-gkspkard>e</span><span style="animation-delay:450ms;width:" data-astro-cid-gkspkard>t</span><span style="animation-delay:475ms;width:" data-astro-cid-gkspkard>作</span><span style="animation-delay:500ms;width:" data-astro-cid-gkspkard>為</span><span style="animation-delay:525ms;width:" data-astro-cid-gkspkard>資</span><span style="animation-delay:550ms;width:" data-astro-cid-gkspkard>料</span><span style="animation-delay:575ms;width:" data-astro-cid-gkspkard>庫</span></h1><h2 id="介紹"><strong>介紹</strong></h2>
+</style><script type="module" src="/_astro/page.BvKxy2Uc.js"></script></head> <html lang="zh-Hant-TW" data-astro-cid-37fxchfa> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="generator" content="Astro v5.12.8"><link rel="icon" href="/favicon.ico"></head> <body data-astro-cid-37fxchfa> <header data-astro-cid-pux6a34n> <nav data-astro-cid-pux6a34n> <a href="/" data-astro-cid-pux6a34n> トリコじかけの明け暮れ</a> <a href="/rss.xml" target="_blank" data-astro-cid-pux6a34n> rss</a> <a style="display: none;" href="/sitemap.xml" target="_blank" data-astro-cid-pux6a34n> sitemap</a> </nav> </header>  <main class="container" data-astro-cid-37fxchfa>  <article data-astro-cid-5grsw2hi> <span class="date" data-astro-cid-5grsw2hi>2022.07.23 Saturday</span> <h1 class="title" data-astro-cid-gkspkard> <span style="animation-delay:125ms" data-astro-cid-gkspkard>使</span><span style="animation-delay:150ms" data-astro-cid-gkspkard>用</span><span style="animation-delay:175ms" data-astro-cid-gkspkard>G</span><span style="animation-delay:200ms" data-astro-cid-gkspkard>o</span><span style="animation-delay:225ms" data-astro-cid-gkspkard>o</span><span style="animation-delay:250ms" data-astro-cid-gkspkard>g</span><span style="animation-delay:275ms" data-astro-cid-gkspkard>l</span><span style="animation-delay:300ms" data-astro-cid-gkspkard>e</span><span style="animation-delay:325ms;width:.25em;" data-astro-cid-gkspkard> </span><span style="animation-delay:350ms" data-astro-cid-gkspkard>S</span><span style="animation-delay:375ms" data-astro-cid-gkspkard>h</span><span style="animation-delay:400ms" data-astro-cid-gkspkard>e</span><span style="animation-delay:425ms" data-astro-cid-gkspkard>e</span><span style="animation-delay:450ms" data-astro-cid-gkspkard>t</span><span style="animation-delay:475ms" data-astro-cid-gkspkard>作</span><span style="animation-delay:500ms" data-astro-cid-gkspkard>為</span><span style="animation-delay:525ms" data-astro-cid-gkspkard>資</span><span style="animation-delay:550ms" data-astro-cid-gkspkard>料</span><span style="animation-delay:575ms" data-astro-cid-gkspkard>庫</span> </h1>   <h2 id="介紹"><strong>介紹</strong></h2>
 <ul>
 <li>使用 Google 的 Sheet API 實現簡易資料庫處理</li>
 <li>可將 Sheet 內容轉為 JSON 格式輸出</li>
@@ -46,7 +44,7 @@
 </li>
 <li>主要內容在 <code>feed.entry.content</code> 或 <code>feed.entry.gs$cell</code> 裡</li>
 <li>資料結構：
-<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0"><code><span class="line"><span style="color:#F8F8F2">{</span></span>
+<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#F8F8F2">{</span></span>
 <span class="line"><span style="color:#8BE9FE">  "</span><span style="color:#8BE9FD">version</span><span style="color:#8BE9FE">"</span><span style="color:#FF79C6">:</span><span style="color:#E9F284"> "</span><span style="color:#F1FA8C">1.0</span><span style="color:#E9F284">"</span><span style="color:#F8F8F2">,</span></span>
 <span class="line"><span style="color:#8BE9FE">  "</span><span style="color:#8BE9FD">encoding</span><span style="color:#8BE9FE">"</span><span style="color:#FF79C6">:</span><span style="color:#E9F284"> "</span><span style="color:#F1FA8C">UTF-8</span><span style="color:#E9F284">"</span><span style="color:#F8F8F2">,</span></span>
 <span class="line"><span style="color:#8BE9FE">  "</span><span style="color:#8BE9FD">feed</span><span style="color:#8BE9FE">"</span><span style="color:#FF79C6">:</span><span style="color:#F8F8F2"> {</span></span>
@@ -166,7 +164,7 @@
 </ul>
 <details>
   <summary>範例程式</summary>
-<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0"><code><span class="line"><span style="color:#6272A4">// Sheet 網址裡 [sheet-id] 的部份</span></span>
+<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#6272A4">// Sheet 網址裡 [sheet-id] 的部份</span></span>
 <span class="line"><span style="color:#6272A4">// https://docs.google.com/spreadsheets/d/[sheet-id]/</span></span>
 <span class="line"><span style="color:#6272A4">// </span></span>
 <span class="line"><span style="color:#6272A4">//            col1 col2</span></span>
@@ -360,13 +358,13 @@
 <li><a href="https://developers.google.com/apps-script/reference/spreadsheet/sheet" target="_blank">Sheet</a></li>
 <li><a href="https://developers.google.com/apps-script/guides/web" target="_blank">Web Apps</a></li>
 <li>處理 GET
-<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0"><code><span class="line"><span style="color:#FF79C6">function</span><span style="color:#50FA7B"> doGet</span><span style="color:#F8F8F2">(</span><span style="color:#FFB86C;font-style:italic">e</span><span style="color:#F8F8F2">) {</span></span>
+<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#FF79C6">function</span><span style="color:#50FA7B"> doGet</span><span style="color:#F8F8F2">(</span><span style="color:#FFB86C;font-style:italic">e</span><span style="color:#F8F8F2">) {</span></span>
 <span class="line"><span style="color:#FF79C6">  const</span><span style="color:#F8F8F2"> target </span><span style="color:#FF79C6">=</span><span style="color:#F8F8F2"> e.parameter.target;</span></span>
 <span class="line"><span style="color:#50FA7B">  getHandler</span><span style="color:#F8F8F2">(target);</span></span>
 <span class="line"><span style="color:#F8F8F2">}</span></span></code></pre>
 </li>
 <li>處理 POST
-<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0"><code><span class="line"><span style="color:#FF79C6">function</span><span style="color:#50FA7B"> doPost</span><span style="color:#F8F8F2">(</span><span style="color:#FFB86C;font-style:italic">e</span><span style="color:#F8F8F2">) {</span></span>
+<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#FF79C6">function</span><span style="color:#50FA7B"> doPost</span><span style="color:#F8F8F2">(</span><span style="color:#FFB86C;font-style:italic">e</span><span style="color:#F8F8F2">) {</span></span>
 <span class="line"><span style="color:#FF79C6">  const</span><span style="color:#F8F8F2"> parameter </span><span style="color:#FF79C6">=</span><span style="color:#BD93F9"> JSON</span><span style="color:#F8F8F2">.</span><span style="color:#50FA7B">parse</span><span style="color:#F8F8F2">(e.postData.contents);</span></span>
 <span class="line"><span style="color:#FF79C6">  const</span><span style="color:#F8F8F2"> target </span><span style="color:#FF79C6">=</span><span style="color:#F8F8F2"> parameter.target;</span></span>
 <span class="line"><span style="color:#50FA7B">  postHandler</span><span style="color:#F8F8F2">(target);</span></span>
@@ -397,7 +395,7 @@
 <li>字串：<code>return ContentService.createTextOutput("回傳字串");</code></li>
 <li>HTML：<code>return HtmlService.createHtmlOutput(HTMLString);</code></li>
 <li>JSON：
-<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0"><code><span class="line"><span style="color:#FF79C6">const</span><span style="color:#F8F8F2"> JSONString </span><span style="color:#FF79C6">=</span><span style="color:#BD93F9"> JSON</span><span style="color:#F8F8F2">.</span><span style="color:#50FA7B">stringify</span><span style="color:#F8F8F2">(result);</span></span>
+<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#FF79C6">const</span><span style="color:#F8F8F2"> JSONString </span><span style="color:#FF79C6">=</span><span style="color:#BD93F9"> JSON</span><span style="color:#F8F8F2">.</span><span style="color:#50FA7B">stringify</span><span style="color:#F8F8F2">(result);</span></span>
 <span class="line"><span style="color:#FF79C6">return</span><span style="color:#F8F8F2"> ContentService.</span><span style="color:#50FA7B">createTextOutput</span><span style="color:#F8F8F2">(JSONString).</span><span style="color:#50FA7B">setMimeType</span><span style="color:#F8F8F2">(</span></span>
 <span class="line"><span style="color:#F8F8F2">  ContentService.MimeType.</span><span style="color:#BD93F9">JSON</span></span>
 <span class="line"><span style="color:#F8F8F2">);</span></span></code></pre>
@@ -410,7 +408,7 @@
 <li>透過網址傳送參數</li>
 <li>參數傳到 <code>e.parameter</code></li>
 </ul>
-<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0"><code><span class="line"><span style="color:#FF79C6">const</span><span style="color:#F8F8F2"> apiUrl </span><span style="color:#FF79C6">=</span><span style="color:#E9F284"> ""</span><span style="color:#F8F8F2">;</span></span>
+<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#FF79C6">const</span><span style="color:#F8F8F2"> apiUrl </span><span style="color:#FF79C6">=</span><span style="color:#E9F284"> ""</span><span style="color:#F8F8F2">;</span></span>
 <span class="line"><span style="color:#FF79C6">const</span><span style="color:#F8F8F2"> action </span><span style="color:#FF79C6">=</span><span style="color:#E9F284"> "</span><span style="color:#F1FA8C">getSpecificColumns</span><span style="color:#E9F284">"</span><span style="color:#F8F8F2">;</span></span>
 <span class="line"><span style="color:#FF79C6">const</span><span style="color:#F8F8F2"> columnsArray </span><span style="color:#FF79C6">=</span><span style="color:#F8F8F2"> [</span><span style="color:#BD93F9">1</span><span style="color:#F8F8F2">, </span><span style="color:#BD93F9">2</span><span style="color:#F8F8F2">, </span><span style="color:#BD93F9">3</span><span style="color:#F8F8F2">];</span></span>
 <span class="line"><span style="color:#6272A4">// 若網址參數內有另外傳入結構式資料</span></span>
@@ -439,7 +437,7 @@
 <li>透過請求傳送資料</li>
 <li>資料傳到 <code>e.postData.contents</code></li>
 </ul>
-<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0"><code><span class="line"><span style="color:#FF79C6">const</span><span style="color:#F8F8F2"> apiUrl </span><span style="color:#FF79C6">=</span><span style="color:#E9F284"> ""</span><span style="color:#F8F8F2">;</span></span>
+<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#FF79C6">const</span><span style="color:#F8F8F2"> apiUrl </span><span style="color:#FF79C6">=</span><span style="color:#E9F284"> ""</span><span style="color:#F8F8F2">;</span></span>
 <span class="line"><span style="color:#FF79C6">const</span><span style="color:#F8F8F2"> postData </span><span style="color:#FF79C6">=</span><span style="color:#F8F8F2"> {</span></span>
 <span class="line"><span style="color:#F8F8F2">  action</span><span style="color:#FF79C6">:</span><span style="color:#E9F284"> "</span><span style="color:#F1FA8C">appendRow</span><span style="color:#E9F284">"</span><span style="color:#F8F8F2">,</span></span>
 <span class="line"><span style="color:#F8F8F2">  data</span><span style="color:#FF79C6">:</span><span style="color:#F8F8F2"> {</span></span>
@@ -505,7 +503,7 @@
 <ul>
 <li><code>Range#setValues(values)</code></li>
 <li>
-<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0"><code><span class="line"><span style="color:#FF79C6">const</span><span style="color:#F8F8F2"> rowLength </span><span style="color:#FF79C6">=</span><span style="color:#F8F8F2"> array.length;</span></span>
+<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#FF79C6">const</span><span style="color:#F8F8F2"> rowLength </span><span style="color:#FF79C6">=</span><span style="color:#F8F8F2"> array.length;</span></span>
 <span class="line"><span style="color:#FF79C6">const</span><span style="color:#F8F8F2"> colLength </span><span style="color:#FF79C6">=</span><span style="color:#F8F8F2"> array[</span><span style="color:#BD93F9">0</span><span style="color:#F8F8F2">].length;</span></span>
 <span class="line"><span style="color:#F8F8F2">sheet.</span><span style="color:#50FA7B">getRange</span><span style="color:#F8F8F2">(</span><span style="color:#BD93F9">1</span><span style="color:#F8F8F2">, </span><span style="color:#BD93F9">1</span><span style="color:#F8F8F2">, rowLength, colLength).</span><span style="color:#50FA7B">setValues</span><span style="color:#F8F8F2">(array);</span></span></code></pre>
 </li>
@@ -592,7 +590,7 @@
 </ul>
 </li>
 </ul>
-<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0"><code><span class="line"><span style="color:#FF79C6">function</span><span style="color:#50FA7B"> sendToDiscord</span><span style="color:#F8F8F2">(</span><span style="color:#FFB86C;font-style:italic">message</span><span style="color:#F8F8F2">) {</span></span>
+<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#FF79C6">function</span><span style="color:#50FA7B"> sendToDiscord</span><span style="color:#F8F8F2">(</span><span style="color:#FFB86C;font-style:italic">message</span><span style="color:#F8F8F2">) {</span></span>
 <span class="line"><span style="color:#FF79C6">  const</span><span style="color:#F8F8F2"> url      </span><span style="color:#FF79C6">=</span><span style="color:#E9F284"> ''</span><span style="color:#F8F8F2">; </span><span style="color:#6272A4">// 上方建立的 Webhook 網址</span></span>
 <span class="line"></span>
 <span class="line"><span style="color:#FF79C6">  const</span><span style="color:#F8F8F2"> token    </span><span style="color:#FF79C6">=</span><span style="color:#E9F284"> ''</span><span style="color:#F8F8F2">; </span><span style="color:#6272A4">// Webhook 網址後半的 token 部份</span></span>
@@ -621,7 +619,7 @@
 <span class="line"><span style="color:#F8F8F2">  response </span><span style="color:#FF79C6">=</span><span style="color:#F8F8F2"> UrlFetchApp.</span><span style="color:#50FA7B">fetch</span><span style="color:#F8F8F2">(url, params);</span></span>
 <span class="line"><span style="color:#F8F8F2">}</span></span></code></pre>
 <h3 id="unit-test">Unit Test</h3>
-<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0"><code><span class="line"><span style="color:#FF79C6">function</span><span style="color:#50FA7B"> assert</span><span style="color:#F8F8F2">(</span><span style="color:#FFB86C;font-style:italic">cond</span><span style="color:#F8F8F2">) {</span></span>
+<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#FF79C6">function</span><span style="color:#50FA7B"> assert</span><span style="color:#F8F8F2">(</span><span style="color:#FFB86C;font-style:italic">cond</span><span style="color:#F8F8F2">) {</span></span>
 <span class="line"><span style="color:#FF79C6">  if</span><span style="color:#F8F8F2"> (cond </span><span style="color:#FF79C6">!==</span><span style="color:#BD93F9"> true</span><span style="color:#F8F8F2">) </span><span style="color:#FF79C6">throw</span><span style="color:#E9F284"> '</span><span style="color:#F1FA8C">NG</span><span style="color:#E9F284">'</span></span>
 <span class="line"><span style="color:#F8F8F2">}</span></span>
 <span class="line"></span>
@@ -639,7 +637,7 @@
 <span class="line"><span style="color:#FF79C6">  throw</span><span style="color:#E9F284"> '</span><span style="color:#F1FA8C">NG: No expection.</span><span style="color:#E9F284">'</span><span style="color:#F8F8F2">;</span></span>
 <span class="line"><span style="color:#F8F8F2">}</span></span></code></pre>
 <h3 id="save-as-excel-file">Save as excel file</h3>
-<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0"><code><span class="line"><span style="color:#FF79C6">var</span><span style="color:#F8F8F2"> sheetID </span><span style="color:#FF79C6">=</span><span style="color:#E9F284"> ""</span><span style="color:#F8F8F2">;</span></span>
+<pre class="astro-code dracula" style="background-color:#282A36;color:#F8F8F2; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#FF79C6">var</span><span style="color:#F8F8F2"> sheetID </span><span style="color:#FF79C6">=</span><span style="color:#E9F284"> ""</span><span style="color:#F8F8F2">;</span></span>
 <span class="line"><span style="color:#FF79C6">var</span><span style="color:#F8F8F2"> fetchUrl </span><span style="color:#FF79C6">=</span></span>
 <span class="line"><span style="color:#E9F284">  "</span><span style="color:#F1FA8C">https://docs.google.com/feeds/download/spreadsheets/Export?key=</span><span style="color:#E9F284">"</span><span style="color:#FF79C6"> +</span></span>
 <span class="line"><span style="color:#F8F8F2">  sheetID </span><span style="color:#FF79C6">+</span></span>
@@ -703,13 +701,13 @@
 <li><a href="https://qiita.com/Robot-Inventor/items/56e2b7b69760d045fad3" target="_blank">【2020 年最新版】カスタマイズしたフォームから JavaScript で Google フォームに回答を送信</a></li>
 <li><a href="https://valmore.work/auto-response-from-google-form/" target="_blank">【GAS】自動返信機能付き Google フォームの作り方</a></li>
 <li><a href="https://zenn.dev/howdy39/articles/066bb145b8f247" target="_blank">GoogleフォームとGASを使って利便性高くセキュアな共有ドライブ運用を作る</a></li>
-</ul></article></main><footer data-astro-cid-sz7xmlte><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noreferrer noopener nofollow" data-astro-cid-sz7xmlte>
+</ul>  </article>  </main> <footer data-astro-cid-sz7xmlte> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noreferrer noopener nofollow" data-astro-cid-sz7xmlte>
 CC BY-NC-SA 4.0
-</a><div class="right" data-astro-cid-sz7xmlte>
+</a> <div class="right" data-astro-cid-sz7xmlte>
 Made with <span class="heart" data-astro-cid-sz7xmlte>❤️</span> and
 <a href="https://astro.new/" target="_blank" rel="noreferrer noopener nofollow" data-astro-cid-sz7xmlte>
 Astro
-</a></div></footer></body><script async src="https://www.googletagmanager.com/gtag/js?id=G-CRDP7WTXSQ"></script><script>
+</a> </div> </footer>   </body> <script async src="https://www.googletagmanager.com/gtag/js?id=G-CRDP7WTXSQ"></script> <script>
 window.dataLayer = window.dataLayer || [];
 function gtag() {
   dataLayer.push(arguments);
@@ -717,4 +715,4 @@ function gtag() {
 gtag("js", new Date());
 
 gtag("config", "G-CRDP7WTXSQ");
-</script></html>
+</script> </html> 
