@@ -1,15 +1,18 @@
-import satori from 'satori';
-import { html } from 'satori-html';
-import { Resvg } from '@resvg/resvg-js';
+import satori from "satori";
+import { html } from "satori-html";
+import { Resvg } from "@resvg/resvg-js";
 import { getAllBlogsStatic } from "../../scripts/blog";
+import type { APIContext } from 'astro';
 
-import fs from 'fs';
-import path from 'path';
-const FusionPixel = fs.readFileSync(path.resolve('./src/styles/fonts/fusion-pixel-12px-proportional-zh_hant.otf'));
+import fs from "fs";
+import path from "path";
+const FusionPixel = fs.readFileSync(
+  path.resolve("./src/styles/fonts/fusion-pixel-12px-proportional-zh_hant.otf"),
+);
 
 export async function getStaticPaths() {
-    const content = await getAllBlogsStatic();
-    return content;
+  const content = await getAllBlogsStatic();
+  return content;
 }
 
 const height = 630;
@@ -24,17 +27,17 @@ export async function GET({ url, params, props }: APIContext) {
     style="background: #cadc9f;">
     <div tw="flex w-full h-1/4 items-center">
       <div tw="flex w-full px-8" >
-        <h2 tw="flex flex-col font-extrabold w-full tracking-tight"
+        <h2 tw="flex flex-col font-extrabold w-full text-3xl tracking-tight"
           style="color: #8bac0f;"
         >
-          <span tw="block ml-auto text-5xl" style=" 
+          <span tw="ml-auto text-5xl" style=" 
           text-shadow: #306230 2px 0px, #306230 1px 0px,
           #306230 2px 1px, #306230 1px 1px,
           #306230 2px 2px, #306230 1px 2px,
           #306230 0px 2px, #306230 3px 3px,
           #306230 2px 3px, #306230 1px 3px,
           #306230 0px 3px;">0xF6BFB5</span>
-          <span tw="block ml-auto text-3xl">トリコじかけの明け暮れ</span>
+          <span tw="ml-auto text-3xl">トリコじかけの明け暮れ</span>
         </h2>
       </div>
     </div>
@@ -65,60 +68,47 @@ export async function GET({ url, params, props }: APIContext) {
       text-overflow: ellipsis;
       line-height: 0.9;
       ">
-        ${(data as any).summary ? '▽' + (data as any).summary : ''}
+        ${(data as any).summary ? "▽" + (data as any).summary : ""}
       </p>
       <p tw="block ml-auto">
       ${
         new Date(data.date).getFullYear() +
         "-" +
-        new Date(data.date).toLocaleDateString("en-US", { month: "2-digit", }) +
+        new Date(data.date).toLocaleDateString("en-US", { month: "2-digit" }) +
         "-" +
-        new Date(data.date).toLocaleDateString("en-US", { day: "2-digit", })
+        new Date(data.date).toLocaleDateString("en-US", { day: "2-digit" })
       }</p>
     </div>
-  </div>`
+  </div>`;
 
   let svg = await satori(out, {
     fonts: [
       {
-        name: 'Fusion Pixel',
+        name: "Fusion Pixel",
         data: Buffer.from(FusionPixel),
-        style: 'normal'
-      }
+        style: "normal",
+      },
     ],
     height,
-    width
+    width,
   });
 
   const resvg = new Resvg(svg, {
     font: {
-      loadSystemFonts: false
+      loadSystemFonts: false,
     },
     fitTo: {
-      mode: 'width',
-      value: width
-    }
+      mode: "width",
+      value: width,
+    },
   });
 
   const image = resvg.render();
 
-  return {
-      headers: {
-        'Content-Type': 'image/png',
-        'Cache-Control': 'public, max-age=31536000, immutable'
-      },
-
-      body: image.asPng()
-    }
-
-  return new Response(
-    JSON.stringify({
-      headers: {
-        'Content-Type': 'image/png',
-        'Cache-Control': 'public, max-age=31536000, immutable'
-      },
-
-      body: image.asPng()
-    })
-  )
+  return new Response(new Uint8Array(image.asPng()), {
+    headers: {
+      "Content-Type": "image/png",
+      "Cache-Control": "public, max-age=31536000, immutable",
+    },
+  });
 }
